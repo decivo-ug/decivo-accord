@@ -175,6 +175,9 @@ export async function initCommand(
     else await penCommand(common, t, print)
   }
   print(t('init.next'))
+  // Only after a register was really written, not on a dry run or a refusal: where questions go.
+  // Accord sends nothing home, so this line is how a team finds its way back.
+  print(t('init.feedback'))
   return hasErrors(plan.register.issues) ? 1 : 0
 }
 
