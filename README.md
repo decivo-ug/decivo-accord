@@ -6,6 +6,10 @@
 
 Design tokens usually live in four places at once: a Figma file, a design tool for drafts, a token file and the CSS that ships. Sync tools copy values between them, and whoever writes last wins. Accord does it differently. One **register** in your repository (`.accord/`, [DTCG 2025.10](https://www.designtokens.org/)) is the truth. Figma, Pencil, Claude Design and code are working surfaces in front of it. A change on a surface becomes a **proposal**. A check layer routes the proposal by **ownership** and **rules**: safe changes go through on their own, and everything else goes to the person who owns it. Agents read the same register, rules included with their reasons, and check themselves before every commit.
 
+![A terminal session in 45 seconds: accord init builds the register from a Figma file, accord check catches a hard-coded colour, a rounder card radius goes through, a new shade of blue goes to design, and a deleted variable goes to a person.](docs/demo.svg)
+
+The recording is a real run of the [demo](examples/demo/), shortened; `node examples/demo/record.mjs` makes it again.
+
 ## Sync versus governance
 
 | | Typical token sync | decivo Accord |
