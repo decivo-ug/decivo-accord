@@ -2,6 +2,11 @@
 
 All packages (`@decivo/accord-*`) are released together under one version. Dates are release dates.
 
+## Unreleased
+
+### Added
+- `accord init` ends with one line that says where questions and feedback go, and where to get help with the setup. Not on a dry run.
+
 ## 0.2.3 – 2026-11-12
 
 Fixes from a review of the 0.2.1 changes, and Windows in CI.
