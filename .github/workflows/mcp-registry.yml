@@ -1,0 +1,35 @@
+name: MCP Registry
+
+# Publishes packages/mcp/server.json to the official MCP Registry (registry.modelcontextprotocol.io).
+# Run it by hand after a release, once the packages are on npm: the registry checks that the npm
+# release of @decivo/accord-mcp carries the same mcpName as server.json.
+# No secret needed: the registry accepts GitHub's OIDC token for the namespace io.github.decivo-ug/*.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write # GitHub OIDC, the registry's proof that this run belongs to decivo-ug
+
+concurrency:
+  group: mcp-registry
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: packages/mcp
+    steps:
+      - uses: actions/checkout@v7
+      - name: Install mcp-publisher
+        run: |
+          curl -fsSL "https://github.com/modelcontextprotocol/registry/releases/latest/download/mcp-publisher_linux_amd64.tar.gz" | tar xz mcp-publisher
+      - name: Validate server.json
+        run: ./mcp-publisher validate
+      - name: Authenticate
+        run: ./mcp-publisher login github-oidc
+      - name: Publish
+        run: ./mcp-publisher publish
