@@ -31,4 +31,21 @@ for (const file of files) {
     console.log(`${json.name} ${version}`)
   }
 }
+// The MCP Registry entry (packages/mcp/server.json) names the npm release it points to: same version.
+const serverFile = join(root, 'packages/mcp/server.json')
+if (existsSync(serverFile)) {
+  const server = JSON.parse(readFileSync(serverFile, 'utf8'))
+  const versions = [server.version, ...(server.packages ?? []).map((entry) => entry.version)]
+  if (check) {
+    if (versions.some((found) => found !== version)) {
+      console.error(`packages/mcp/server.json is ${versions.join(', ')}, expected ${version}`)
+      wrong++
+    }
+  } else {
+    server.version = version
+    for (const entry of server.packages ?? []) entry.version = version
+    writeFileSync(serverFile, `${JSON.stringify(server, null, 2)}\n`)
+    console.log(`packages/mcp/server.json ${version}`)
+  }
+}
 process.exit(wrong ? 1 : 0)

@@ -2,6 +2,11 @@
 
 All packages (`@decivo/accord-*`) are released together under one version. Dates are release dates.
 
+## Unreleased
+
+### Added
+- `@decivo/accord-mcp` carries the metadata for the MCP Registry (`mcpName`, `server.json`), so the server can be listed as `io.github.decivo-ug/accord` with the next release.
+
 ## 0.2.3 – 2026-11-12
 
 Fixes from a review of the 0.2.1 changes, and Windows in CI.

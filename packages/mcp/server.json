@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.decivo-ug/accord",
+  "title": "decivo Accord",
+  "description": "Design tokens, component contracts and design decisions for coding agents, with check_change.",
+  "repository": {
+    "url": "https://github.com/decivo-ug/decivo-accord",
+    "source": "github",
+    "subfolder": "packages/mcp"
+  },
+  "version": "0.2.3",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@decivo/accord-mcp",
+      "version": "0.2.3",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
