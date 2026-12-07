@@ -6,6 +6,10 @@
 
 Design-Tokens leben meist an vier Orten gleichzeitig: in einer Figma-Datei, in einem Werkzeug für Entwürfe, in einer Token-Datei und im CSS, das ausgeliefert wird. Sync-Werkzeuge kopieren Werte zwischen ihnen hin und her, und wer zuletzt schreibt, gewinnt. Accord macht es anders. Ein **Register** im Repository (`.accord/`, [DTCG 2025.10](https://www.designtokens.org/)) ist die Wahrheit. Figma, Pencil, Claude Design und Code sind Arbeitsflächen davor. Eine Änderung auf einer Arbeitsfläche wird ein **Vorschlag**. Die Prüfschicht routet ihn nach **Besitz** und **Regeln**: Sicheres geht von selbst durch, alles andere geht an den Menschen, dem die Eigenschaft gehört. Agenten lesen dasselbe Register, samt Regeln und Begründungen, und prüfen sich vor jedem Commit selbst.
 
+![Eine Terminal-Sitzung in 45 Sekunden: accord init baut das Register aus einer Figma-Datei, accord check findet eine fest verdrahtete Farbe, ein runderer Karten-Radius geht durch, ein neuer Blauton geht an Design, und eine gelöschte Variable geht an einen Menschen.](docs/demo.svg)
+
+Die Aufnahme ist ein echter Lauf der [Demo](examples/demo/), gekürzt und auf Englisch; `node examples/demo/record.mjs` erzeugt sie neu.
+
 ## Synchronisieren oder entscheiden
 
 | | Übliche Token-Synchronisation | decivo Accord |

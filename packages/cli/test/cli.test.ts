@@ -103,6 +103,48 @@ describe('accord init', () => {
   })
 })
 
+describe('accord init says where questions go', () => {
+  const dirs: string[] = []
+  const project = async () => {
+    const dir = await mkdtemp(join(tmpdir(), 'accord-'))
+    dirs.push(dir)
+    await cp(fixture, dir, { recursive: true })
+    return dir
+  }
+  const feedback = (lines: string[]) => lines.filter((line) => line.includes('decivo-accord/issues'))
+  afterAll(() => Promise.all(dirs.map((dir) => rm(dir, { recursive: true, force: true }))))
+
+  it('prints the feedback line once, last, after the register was written', async () => {
+    const lines: string[] = []
+    const root = await project()
+    await initCommand({ root, register: '.accord', force: false, dryRun: false }, t, (text) =>
+      lines.push(text),
+    )
+    expect(feedback(lines)).toHaveLength(1)
+    expect(lines.at(-1)).toBe(t('init.feedback'))
+    expect(lines.at(-2)).toBe(t('init.next'))
+  })
+
+  it('stays quiet on a dry run and when it refuses to overwrite', async () => {
+    const root = await project()
+    const dry: string[] = []
+    await initCommand({ root, register: '.accord', force: false, dryRun: true }, t, (text) => dry.push(text))
+    expect(feedback(dry)).toEqual([])
+
+    await initCommand({ root, register: '.accord', force: false, dryRun: false }, t, () => {})
+    const refused: string[] = []
+    await initCommand({ root, register: '.accord', force: false, dryRun: false }, t, (text) =>
+      refused.push(text),
+    )
+    expect(feedback(refused)).toEqual([])
+  })
+
+  it('links the German page for German locales and the English page otherwise', () => {
+    expect(translator('de')('init.feedback')).toContain('https://www.decivo.de/de/accord')
+    expect(translator('en')('init.feedback')).toContain('https://www.decivo.de/en/accord')
+  })
+})
+
 describe('accord diff on a freshly initialised register', () => {
   let dir: string
   const out: string[] = []

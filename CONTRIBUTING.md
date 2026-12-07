@@ -43,7 +43,7 @@ The public packages (`@decivo/accord-*`, everything under `packages/` that is no
 2. `pnpm release:check` (it builds from a clean `dist` itself). The check packs every package as npm gets it, looks inside the tarballs (only `dist`, README and LICENSE; no tests, local paths or credentials; every import is a dependency), installs them into an empty project and runs the demo and the MCP server there with the network blocked.
 3. Run the `Release` workflow by hand once: the same checks and a dry run of the publish.
 4. Tag `vX.Y.Z` on main and push the tag. The workflow checks that the tag matches the versions and publishes with provenance.
-5. Update the entry in the [MCP Registry](https://registry.modelcontextprotocol.io): in `packages/mcp`, run `mcp-publisher login github` and `mcp-publisher publish`. `server.json` there carries the version from step 1; the registry checks that the npm release has the same `mcpName` in its `package.json`.
+5. Update the entry in the [MCP Registry](https://registry.modelcontextprotocol.io): run the `MCP Registry` workflow by hand once the packages are on npm. It validates and publishes `packages/mcp/server.json`, which carries the version from step 1; the registry checks that the npm release has the same `mcpName` in its `package.json`. By hand instead: `mcp-publisher login github` and `mcp-publisher publish` in `packages/mcp`.
 
 ## Questions
 

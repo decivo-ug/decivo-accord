@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 884 376" width="884" height="376" role="img" aria-labelledby="t d">
+<title id="t">decivo Accord in 45 seconds</title>
+<desc id="d">A terminal session: accord init builds the register from a Figma file; accord check catches a hard-coded colour; a rounder card radius goes through; a new shade of blue goes to design; a deleted variable goes to a person.</desc>
+<style>
+text{font:14px "IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#1f2a33;opacity:0}
+.caption{font-weight:600;fill:#3c6681}
+.command{font-weight:600;fill:#111a21}
+.stop{fill:#a4262c}
+.go{fill:#1c6b3a}
+.owner{fill:#8a4b00}
+.bar{font:12px "IBM Plex Sans",system-ui,sans-serif;fill:#52616b;opacity:1}
+@keyframes l0{0%,0.682%{opacity:0}0.932%,16.354%{opacity:1}16.364%,100%{opacity:0}}.l0{animation:l0 43.97s linear infinite}
+@keyframes l1{0%,2.047%{opacity:0}2.297%,16.354%{opacity:1}16.364%,100%{opacity:0}}.l1{animation:l1 43.97s linear infinite}
+@keyframes l2{0%,6.187%{opacity:0}6.437%,16.354%{opacity:1}16.364%,100%{opacity:0}}.l2{animation:l2 43.97s linear infinite}
+@keyframes l3{0%,6.346%{opacity:0}6.596%,16.354%{opacity:1}16.364%,100%{opacity:0}}.l3{animation:l3 43.97s linear infinite}
+@keyframes l4{0%,6.505%{opacity:0}6.755%,16.354%{opacity:1}16.364%,100%{opacity:0}}.l4{animation:l4 43.97s linear infinite}
+@keyframes l5{0%,6.664%{opacity:0}6.914%,16.354%{opacity:1}16.364%,100%{opacity:0}}.l5{animation:l5 43.97s linear infinite}
+@keyframes l6{0%,6.824%{opacity:0}7.074%,16.354%{opacity:1}16.364%,100%{opacity:0}}.l6{animation:l6 43.97s linear infinite}
+@keyframes l7{0%,6.983%{opacity:0}7.233%,16.354%{opacity:1}16.364%,100%{opacity:0}}.l7{animation:l7 43.97s linear infinite}
+@keyframes l8{0%,7.142%{opacity:0}7.392%,16.354%{opacity:1}16.364%,100%{opacity:0}}.l8{animation:l8 43.97s linear infinite}
+@keyframes l9{0%,7.301%{opacity:0}7.551%,16.354%{opacity:1}16.364%,100%{opacity:0}}.l9{animation:l9 43.97s linear infinite}
+@keyframes l10{0%,7.460%{opacity:0}7.710%,16.354%{opacity:1}16.364%,100%{opacity:0}}.l10{animation:l10 43.97s linear infinite}
+@keyframes l11{0%,7.620%{opacity:0}7.870%,16.354%{opacity:1}16.364%,100%{opacity:0}}.l11{animation:l11 43.97s linear infinite}
+@keyframes l12{0%,7.779%{opacity:0}8.029%,16.354%{opacity:1}16.364%,100%{opacity:0}}.l12{animation:l12 43.97s linear infinite}
+@keyframes l13{0%,7.938%{opacity:0}8.188%,16.354%{opacity:1}16.364%,100%{opacity:0}}.l13{animation:l13 43.97s linear infinite}
+@keyframes l14{0%,17.036%{opacity:0}17.286%,33.709%{opacity:1}33.719%,100%{opacity:0}}.l14{animation:l14 43.97s linear infinite}
+@keyframes l15{0%,18.401%{opacity:0}18.651%,33.709%{opacity:1}33.719%,100%{opacity:0}}.l15{animation:l15 43.97s linear infinite}
+@keyframes l16{0%,22.222%{opacity:0}22.472%,33.709%{opacity:1}33.719%,100%{opacity:0}}.l16{animation:l16 43.97s linear infinite}
+@keyframes l17{0%,22.381%{opacity:0}22.631%,33.709%{opacity:1}33.719%,100%{opacity:0}}.l17{animation:l17 43.97s linear infinite}
+@keyframes l18{0%,22.541%{opacity:0}22.791%,33.709%{opacity:1}33.719%,100%{opacity:0}}.l18{animation:l18 43.97s linear infinite}
+@keyframes l19{0%,22.700%{opacity:0}22.950%,33.709%{opacity:1}33.719%,100%{opacity:0}}.l19{animation:l19 43.97s linear infinite}
+@keyframes l20{0%,22.859%{opacity:0}23.109%,33.709%{opacity:1}33.719%,100%{opacity:0}}.l20{animation:l20 43.97s linear infinite}
+@keyframes l21{0%,23.018%{opacity:0}23.268%,33.709%{opacity:1}33.719%,100%{opacity:0}}.l21{animation:l21 43.97s linear infinite}
+@keyframes l22{0%,34.391%{opacity:0}34.641%,53.440%{opacity:1}53.450%,100%{opacity:0}}.l22{animation:l22 43.97s linear infinite}
+@keyframes l23{0%,35.756%{opacity:0}36.006%,53.440%{opacity:1}53.450%,100%{opacity:0}}.l23{animation:l23 43.97s linear infinite}
+@keyframes l24{0%,39.020%{opacity:0}39.270%,53.440%{opacity:1}53.450%,100%{opacity:0}}.l24{animation:l24 43.97s linear infinite}
+@keyframes l25{0%,40.384%{opacity:0}40.634%,53.440%{opacity:1}53.450%,100%{opacity:0}}.l25{animation:l25 43.97s linear infinite}
+@keyframes l26{0%,43.569%{opacity:0}43.819%,53.440%{opacity:1}53.450%,100%{opacity:0}}.l26{animation:l26 43.97s linear infinite}
+@keyframes l27{0%,43.728%{opacity:0}43.978%,53.440%{opacity:1}53.450%,100%{opacity:0}}.l27{animation:l27 43.97s linear infinite}
+@keyframes l28{0%,43.887%{opacity:0}44.137%,53.440%{opacity:1}53.450%,100%{opacity:0}}.l28{animation:l28 43.97s linear infinite}
+@keyframes l29{0%,54.123%{opacity:0}54.373%,75.446%{opacity:1}75.456%,100%{opacity:0}}.l29{animation:l29 43.97s linear infinite}
+@keyframes l30{0%,55.487%{opacity:0}55.737%,75.446%{opacity:1}75.456%,100%{opacity:0}}.l30{animation:l30 43.97s linear infinite}
+@keyframes l31{0%,59.070%{opacity:0}59.320%,75.446%{opacity:1}75.456%,100%{opacity:0}}.l31{animation:l31 43.97s linear infinite}
+@keyframes l32{0%,60.434%{opacity:0}60.684%,75.446%{opacity:1}75.456%,100%{opacity:0}}.l32{animation:l32 43.97s linear infinite}
+@keyframes l33{0%,62.982%{opacity:0}63.232%,75.446%{opacity:1}75.456%,100%{opacity:0}}.l33{animation:l33 43.97s linear infinite}
+@keyframes l34{0%,63.141%{opacity:0}63.391%,75.446%{opacity:1}75.456%,100%{opacity:0}}.l34{animation:l34 43.97s linear infinite}
+@keyframes l35{0%,63.300%{opacity:0}63.550%,75.446%{opacity:1}75.456%,100%{opacity:0}}.l35{animation:l35 43.97s linear infinite}
+@keyframes l36{0%,63.460%{opacity:0}63.710%,75.446%{opacity:1}75.456%,100%{opacity:0}}.l36{animation:l36 43.97s linear infinite}
+@keyframes l37{0%,63.619%{opacity:0}63.869%,75.446%{opacity:1}75.456%,100%{opacity:0}}.l37{animation:l37 43.97s linear infinite}
+@keyframes l38{0%,63.619%{opacity:0}63.869%,75.446%{opacity:1}75.456%,100%{opacity:0}}.l38{animation:l38 43.97s linear infinite}
+@keyframes l39{0%,76.129%{opacity:0}76.379%,100.000%{opacity:1}100.010%,100%{opacity:0}}.l39{animation:l39 43.97s linear infinite}
+@keyframes l40{0%,77.493%{opacity:0}77.743%,100.000%{opacity:1}100.010%,100%{opacity:0}}.l40{animation:l40 43.97s linear infinite}
+@keyframes l41{0%,80.598%{opacity:0}80.848%,100.000%{opacity:1}100.010%,100%{opacity:0}}.l41{animation:l41 43.97s linear infinite}
+@keyframes l42{0%,81.963%{opacity:0}82.213%,100.000%{opacity:1}100.010%,100%{opacity:0}}.l42{animation:l42 43.97s linear infinite}
+@keyframes l43{0%,84.510%{opacity:0}84.760%,100.000%{opacity:1}100.010%,100%{opacity:0}}.l43{animation:l43 43.97s linear infinite}
+@keyframes l44{0%,84.670%{opacity:0}84.920%,100.000%{opacity:1}100.010%,100%{opacity:0}}.l44{animation:l44 43.97s linear infinite}
+@keyframes l45{0%,84.829%{opacity:0}85.079%,100.000%{opacity:1}100.010%,100%{opacity:0}}.l45{animation:l45 43.97s linear infinite}
+@keyframes l46{0%,84.988%{opacity:0}85.238%,100.000%{opacity:1}100.010%,100%{opacity:0}}.l46{animation:l46 43.97s linear infinite}
+@media (prefers-reduced-motion:reduce){text[class]{animation:none}.still{opacity:1}}
+</style>
+<rect x="0.5" y="0.5" width="883" height="375" rx="10" fill="#ffffff" stroke="#d5dde3"/>
+<path d="M0.5 35.5h883" stroke="#e6ebef"/>
+<circle cx="22" cy="18" r="3.5" fill="#3c6681"/><circle cx="34" cy="18" r="3.5" fill="#3c6681" opacity="0.7"/><circle cx="46" cy="18" r="3.5" fill="#3c6681" opacity="0.45"/><circle cx="58" cy="18" r="3.5" fill="#3c6681" opacity="0.25"/>
+<text class="bar" x="442" y="22" text-anchor="middle">decivo Accord · examples/demo</text>
+<text class="caption l0" x="22" y="68" xml:space="preserve">One register from the Figma file.</text>
+<text class="command l1" x="22" y="89" xml:space="preserve">$ accord init --figma figma/variables.json</text>
+<text class="out l2" x="22" y="110" xml:space="preserve">decivo Accord · Create register</text>
+<text class="out l3" x="22" y="131" xml:space="preserve">Found:</text>
+<text class="out l4" x="22" y="152" xml:space="preserve">  Stylesheets with variables: src/styles.css</text>
+<text class="out l5" x="22" y="173" xml:space="preserve">  Figma files and exports: figma/variables.json</text>
+<text class="out l6" x="22" y="194" xml:space="preserve">Start source: Figma (9 variables from 1 file(s)) (chosen with --from)</text>
+<text class="out l7" x="22" y="215" xml:space="preserve">Modes: light, dark from Figma (Theme)</text>
+<text class="out l8" x="22" y="236" xml:space="preserve">  3 value(s) for dark in .accord/modes/theme/dark.tokens.json</text>
+<text class="out l9" x="22" y="257" xml:space="preserve">Mapped 5 tokens to their CSS variable (ids.css)</text>
+<text class="out l10" x="22" y="278" xml:space="preserve">0 component contracts from the UI kit (status draft)</text>
+<text class="out l11" x="22" y="299" xml:space="preserve">Register written to .accord</text>
+<text class="out l12" x="22" y="320" xml:space="preserve">Saved the Figma state (9 tokens).</text>
+<text class="out l13" x="22" y="341" xml:space="preserve">Next step: accord diff</text>
+<text class="caption l14" x="22" y="68" xml:space="preserve">A hard-coded colour, caught before the commit, with the fix.</text>
+<text class="command l15" x="22" y="89" xml:space="preserve">$ accord check src/components/Card.tsx</text>
+<text class="stop l16" x="22" y="110" xml:space="preserve">check_change: 1 violation(s), 1 must – fix before committing.</text>
+<text class="out l17" x="22" y="131" xml:space="preserve"></text>
+<text class="stop l18" x="22" y="152" xml:space="preserve">D-001 (must): No hard-coded colours in components</text>
+<text class="out l19" x="22" y="173" xml:space="preserve">  Why: Only then do register changes apply everywhere, and agents do not invent colours.</text>
+<text class="out l20" x="22" y="194" xml:space="preserve">  Fix: Use the register token, e.g. var(--…) or the token’s Tailwind class.</text>
+<text class="out l21" x="22" y="215" xml:space="preserve">  src/components/Card.tsx:12:31  #3c6681 → color.brand (var(--brand))</text>
+<text class="caption l22" x="22" y="68" xml:space="preserve">The designer makes cards rounder. Design owns radii: it goes through.</text>
+<text class="command l23" x="22" y="89" xml:space="preserve">$ designer set "Radius/Card" 16</text>
+<text class="out l24" x="22" y="110" xml:space="preserve">Figma: Radius/Card = 16</text>
+<text class="command l25" x="22" y="131" xml:space="preserve">$ accord figma propose --write</text>
+<text class="out l26" x="22" y="152" xml:space="preserve">decivo Accord · Proposal P-20261206-figma-b680570f from Figma</text>
+<text class="go l27" x="22" y="173" xml:space="preserve">  Route: can be applied automatically</text>
+<text class="out l28" x="22" y="194" xml:space="preserve">  radius.card: 12px → 16px  [owner design]</text>
+<text class="caption l29" x="22" y="68" xml:space="preserve">A new shade of blue. Every new colour is a decision: design decides.</text>
+<text class="command l30" x="22" y="89" xml:space="preserve">$ designer set "Blue/600" "#2a5d7c"</text>
+<text class="out l31" x="22" y="110" xml:space="preserve">Figma: Blue/600 = #2a5d7c</text>
+<text class="command l32" x="22" y="131" xml:space="preserve">$ accord figma propose</text>
+<text class="out l33" x="22" y="152" xml:space="preserve">decivo Accord · Proposal P-20261206-figma-f6d240a4 from Figma</text>
+<text class="owner l34" x="22" y="173" xml:space="preserve">  Route: owner decides (decides: design)</text>
+<text class="out l35" x="22" y="194" xml:space="preserve">  Because: breaks a must rule</text>
+<text class="out l36" x="22" y="215" xml:space="preserve">  blue.600: #3c6681 → #2a5d7c  [owner design]</text>
+<text class="stop l37" x="22" y="236" xml:space="preserve">  ✗ D-002 (must): Colours only from the register – Every new colour is a decision. Without a rule,</text>
+<text class="stop l38" x="22" y="257" xml:space="preserve">    each draft introduces new in-between shades.</text>
+<text class="caption l39 still" x="22" y="68" xml:space="preserve">A variable deleted in Figma. Deletions never sync silently: a person decides.</text>
+<text class="command l40 still" x="22" y="89" xml:space="preserve">$ designer delete "Spacing/4"</text>
+<text class="out l41 still" x="22" y="110" xml:space="preserve">Figma: deleted Spacing/4</text>
+<text class="command l42 still" x="22" y="131" xml:space="preserve">$ accord figma propose</text>
+<text class="out l43 still" x="22" y="152" xml:space="preserve">decivo Accord · Proposal P-20261206-figma-2959db4a from Figma</text>
+<text class="owner l44 still" x="22" y="173" xml:space="preserve">  Route: owner decides (decides: register)</text>
+<text class="out l45 still" x="22" y="194" xml:space="preserve">  Because: breaking change, deletion (always a person), names and existence belong to the register</text>
+<text class="out l46 still" x="22" y="215" xml:space="preserve">  spacing.4: deleted in the tool (was 16px)  [owner register]</text>
+</svg>
