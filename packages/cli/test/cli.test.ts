@@ -111,7 +111,7 @@ describe('accord init says where questions go', () => {
     await cp(fixture, dir, { recursive: true })
     return dir
   }
-  const feedback = (lines: string[]) => lines.filter((line) => line.includes('decivo-accord/issues'))
+  const feedback = (lines: string[]) => lines.filter((line) => line.includes('decivo-accord/discussions'))
   afterAll(() => Promise.all(dirs.map((dir) => rm(dir, { recursive: true, force: true }))))
 
   it('prints the feedback line once, last, after the register was written', async () => {

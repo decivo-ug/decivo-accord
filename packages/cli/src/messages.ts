@@ -22,7 +22,7 @@ const de = {
   'init.components': '{count} Komponentenverträge aus dem UI-Kit (Status draft)',
   'init.next': 'Nächster Schritt: accord diff',
   'init.feedback':
-    'Fragen oder Rückmeldung: https://github.com/decivo-ug/decivo-accord/issues · Hilfe beim Einrichten: https://www.decivo.de/de/accord',
+    'Fragen oder Rückmeldung: https://github.com/decivo-ug/decivo-accord/discussions · Hilfe beim Einrichten: https://www.decivo.de/de/accord',
   'init.keptConfig':
     'accord.config.yaml blieb unverändert (Ausnahmen, Besitzregeln, Name). Zum Neuanlegen die Datei löschen.',
   'init.source': 'Startquelle',
@@ -354,7 +354,7 @@ const en: Record<MessageKey, string> = {
   'init.components': '{count} component contracts from the UI kit (status draft)',
   'init.next': 'Next step: accord diff',
   'init.feedback':
-    'Questions or feedback: https://github.com/decivo-ug/decivo-accord/issues · Help with the setup: https://www.decivo.de/en/accord',
+    'Questions or feedback: https://github.com/decivo-ug/decivo-accord/discussions · Help with the setup: https://www.decivo.de/en/accord',
   'init.keptConfig':
     'accord.config.yaml was kept (exceptions, ownership rules, name). Delete it to recreate it.',
   'init.source': 'Start source',
