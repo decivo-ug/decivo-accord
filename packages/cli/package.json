@@ -1,6 +1,6 @@
 {
   "name": "@decivo/accord-cli",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "description": "accord: the command line for decivo Accord, the register for design decisions that people and agents check against.",
   "license": "MIT",
   "repository": {

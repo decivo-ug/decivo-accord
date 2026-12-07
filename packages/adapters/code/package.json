@@ -1,6 +1,6 @@
 {
   "name": "@decivo/accord-adapter-code",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "description": "Code surface for decivo Accord: reads CSS custom properties, Tailwind v4 themes and hard-coded values.",
   "license": "MIT",
   "repository": {
