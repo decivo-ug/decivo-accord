@@ -47,4 +47,4 @@ The public packages (`@decivo/accord-*`, everything under `packages/` that is no
 
 ## Questions
 
-Open a discussion or an issue. Product questions go to [decivo](https://decivo.de).
+Open a [discussion](https://github.com/decivo-ug/decivo-accord/discussions) or an issue. Product questions go to [decivo](https://decivo.de). Everyone taking part follows the [code of conduct](CODE_OF_CONDUCT.md).
