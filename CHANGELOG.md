@@ -2,11 +2,13 @@
 
 All packages (`@decivo/accord-*`) are released together under one version. Dates are release dates.
 
-## Unreleased
+## 0.2.4 – 2026-12-07
 
 ### Added
 - `@decivo/accord-mcp` carries the metadata for the MCP Registry (`mcpName`, `server.json`), so the server can be listed as `io.github.decivo-ug/accord` with the next release.
 - `accord init` ends with one line that says where questions and feedback go, and where to get help with the setup. Not on a dry run.
+- The README shows a 45-second recording of the demo, from a real run (`examples/demo/record.mjs`, `render.mjs`).
+- A manual `MCP Registry` workflow publishes `packages/mcp/server.json`; `set-version` keeps its version in step.
 
 ## 0.2.3 – 2026-11-12
 
